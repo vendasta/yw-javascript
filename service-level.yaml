@@ -1,0 +1,5 @@
+services:
+  - name: yw-javascript
+    owner: honey-badger
+    nonServiceType: reference
+    description: "JavaScript Style Guide"
